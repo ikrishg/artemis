@@ -19,11 +19,16 @@ const { project, devlogs } = Astro.props;
         href: new URL(project.id, Astro.site).toString(),
       }}
       items={devlogs.map((log) => ({
-        text: log.data.title,
-        href: new URL(log.id, Astro.site).toString(),
+        text: log.id.split("/").pop()!,
+        href: new URL(
+          project.id + "/" + log.id.split("/").pop()!,
+          Astro.site
+        ).toString(),
       }))}
     />
-    <article class="flex-1 overflow-y-auto p-8">
+    <article
+      class="flex-1 overflow-y-auto p-8 prose dark:prose-invert prose-hr:border-black/20 dark:prose-hr:border-white/20 prose-a:underline prose-a:underline-offset-4 mx-auto"
+    >
       <slot />
     </article>
   </main>
