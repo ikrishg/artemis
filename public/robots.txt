@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://blog.krishg.com/sitemap-index.xml
+Sitemap: https://devlogs.krishg.com/sitemap-index.xml

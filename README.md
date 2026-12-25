@@ -1,31 +1,30 @@
 # Artemis
 
-Simple website to store Devlogs to not forget the development process.
+A small static site for keeping development logs ("devlogs"): one markdown note per decision, grouped by project.
 
-[![A screenshot of the Artemis website](https://github.com/ikrishg/artemis/raw/main/.github/screenshot.png)](https://devlogs.krishg.com)
+> **Status: archived project.** This was the source of `devlogs.krishg.com`, which does not currently answer. It never got past a single placeholder entry (`src/content/devlogs/apollo/init.md`), so treat it as a starting point for an Astro content-collections journal, not a finished product. Krish's current site is [krishg.com](https://krishg.com).
 
-## 👋 Introduction
+![A screenshot of the Artemis website](.github/screenshot.png)
 
-## 📦 Tech Stack
+## Introduction
+
+Projects live in `src/content/projects` (markdown or YAML). Devlogs live in `src/content/devlogs/<project>/` and point at a project in their frontmatter. The home page lists projects that have at least one devlog, each project has its own page, and each devlog has its own page with a sidebar.
+
+## Tech stack
 
 - [Astro](https://astro.build/) - Static site generator.
 - [Tailwind CSS](https://tailwindcss.com/) - CSS framework.
-- [Vercel](https://vercel.com/) - Hosting platform.
 - [TypeScript](https://www.typescriptlang.org/) - Type-safe JavaScript.
 
 ### Astro
 
 The premise is simple, static site generation, content collections and markdown support. Astro is perfect for this use case.
 
-### Vercel
+## Deployment
 
-This website is hosted on Vercel. If you want to deploy it yourself, you can use this handy button:
+It builds to plain static files (`pnpm build` writes `dist/`), so any static host works. The site URL is set in `astro.config.mjs`; change `site` for your own domain.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fikrishg%2Fartemis&project-name=artemis&repository-name=artemis&demo-title=Artemis&demo-description=Simple%20website%20to%20store%20Devlogs%20to%20not%20forget%20the%20development%20process.&demo-url=https%3A%2F%2Fdevlogs.krishg.com&demo-image=https%3A%2F%2Fgithub.com%2Fikrishg%2Fartemis%2Fraw%2Fmain%2F.github%2Fscreenshot.png)
-
-## ✌️ Deployment
-
-### Running Locally
+## Running locally
 
 1. Clone the repository:
 
@@ -51,6 +50,8 @@ This website is hosted on Vercel. If you want to deploy it yourself, you can use
    pnpm dev
    ```
 
-## 📜 License
+Needs Node 22.12 or newer. `pnpm check` type-checks and `pnpm build` builds.
+
+## License
 
 This source code for this project is licensed under the [MIT License](LICENSE). Feel free to use, modify, and distribute it as per the terms of the license. However, the devlogs showcased on the website are my original work and are protected under copyright law. Please do not use or reproduce them without my permission.
