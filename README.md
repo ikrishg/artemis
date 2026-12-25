@@ -22,7 +22,7 @@ The premise is simple, static site generation, content collections and markdown 
 
 ## Deployment
 
-It builds to plain static files (`pnpm build` writes `dist/`), so any static host works. The site URL is set in `astro.config.mjs`; change `site` for your own domain.
+It builds to plain static files (`pnpm build` writes `dist/`), so any static host works. The site URL is set in `astro.config.mjs`; change `site` for your own domain (`robots.txt` and the sitemap follow it).
 
 ## Running locally
 
@@ -50,7 +50,7 @@ It builds to plain static files (`pnpm build` writes `dist/`), so any static hos
    pnpm dev
    ```
 
-Needs Node 22.12 or newer. `pnpm check` type-checks and `pnpm build` builds.
+Needs Node 22.23.4 or newer. `pnpm check` type-checks and `pnpm build` builds.
 
 ## License
 
