@@ -1,7 +1,7 @@
 ---
 name: Apollo
 description: Astro Blog built for Speed ⚡️
-website: https://blog.krishg.com
+website: null
 git: apollo
 ---
 

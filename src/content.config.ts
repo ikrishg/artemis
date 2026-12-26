@@ -1,5 +1,6 @@
-import { defineCollection, reference, z } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 const projects = defineCollection({
   loader: glob({ base: './src/content/projects', pattern: '*.{md,yaml}' }),
@@ -18,7 +19,7 @@ const projects = defineCollection({
 
         return {
           host: host ? `https://${host}.com` : 'https://github.com',
-          owner: owner ?? 'kkrishguptaa',
+          owner: owner ?? 'ikrishg',
           // biome-ignore lint/style/noNonNullAssertion: <same as above>
           repo: repo!
         }
